@@ -1,0 +1,6 @@
+{
+  "name": "Mutagen Cosmo Grand Prix. Astra",
+  "description": "Гонки на кораблях-метаморфах над поверхностью чужой планеты Арх-9 с физикой скольжения, планирования, фауной, погодными катаклизмами и сетевым режимом.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
